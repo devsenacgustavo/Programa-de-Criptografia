@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Sistema de Criptografia</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Sistema de Criptografia</h1>
+        <p>
+          Digite uma mensagem para aplicar a criptografia por transposição de
+          caracteres.
+        </p>
+      </header>
+
+      <main>
+        <section class="entrada">
+          <label for="mensagem">Mensagem:</label>
+          <textarea
+            id="mensagem"
+            name="mensagem"
+            placeholder="Escreva a mensagem"
+          ></textarea>
+          <p class="contador">Caracteres: <span id="contador">0</span></p>
+          <button id="criptografar">Criptografar</button>
+        </section>
+
+        <section class="saida">
+          <label for="resultado">Resultado:</label>
+          <output id="resultado">Sem resultado ainda</output>
+        </section>
+
+        <section class="acoes">
+          <button id="descriptografar">Descriptografar</button>
+          <button id="copiar">Copiar</button>
+          <button id="limpar">Limpar</button>
+        </section>
+
+        <section class="status-area">
+          <h2>Informações</h2>
+          <p>Status: <span id="status">Aguardando</span></p>
+        </section>
+      </main>
+
+      <footer>
+        <p>Feito em HTML, CSS e JavaScript.</p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
